@@ -1,0 +1,95 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* BODY */
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #d9a6a6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN CONTAINER */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  max-width: 500px;
+  padding: 20px;
+}
+
+/* HEADINGS & TEXT */
+h1 {
+  font-size: 24px;
+  color: #111;
+}
+
+p {
+  font-size: 15px;
+  color: #333;
+}
+
+/* BUTTON CONTAINER */
+.btn {
+  display: flex;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+/* YES & NO BUTTONS (SAME STYLE) */
+.btn a,
+.btn button {
+  appearance: none;
+  border: none;
+  outline: none;
+  background: #ffffff;
+  color: #111;
+  padding: 14px 36px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+
+  box-shadow:
+    0 12px 25px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+
+  transition: all 0.25s ease;
+}
+
+/* HOVER EFFECT */
+.btn a:hover,
+.btn button:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow:
+    0 18px 35px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* CLICK EFFECT */
+.btn a:active,
+.btn button:active {
+  transform: scale(0.97);
+}
+
+/* FINAL IMAGE (YES PAGE) */
+.final-img {
+  width: 260px;
+  max-width: 85%;
+  border-radius: 25px;
+  object-fit: cover;
+  margin-bottom: 10px;
+
+  box-shadow:
+    0 18px 35px rgba(0, 0, 0, 0.35);
+}
